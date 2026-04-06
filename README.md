@@ -1,4 +1,4 @@
-# servidor-http-com-csrf
+# Servidor HTTP com CSRF
 
 Servidor HTTP em Go para operações bancárias simples, com PostgreSQL, respostas JSON e proteção CSRF nas rotas que alteram dados.
 
